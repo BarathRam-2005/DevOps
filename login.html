@@ -248,7 +248,7 @@
         }
 
         function validatePassword() {
-            const password = passwordInput.value.trim();
+            const password = passwordInput.value;
             if (password.length < 6) {
                 passwordError.classList.add('show');
                 passwordInput.style.borderColor = '#e74c3c';
