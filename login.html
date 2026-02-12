@@ -218,7 +218,7 @@
         const passwordError = document.getElementById('passwordError');
 
         // Email validation regex
-        const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
 
         // Validation functions
         function validateEmail() {
@@ -248,7 +248,7 @@
         }
 
         function validatePassword() {
-            const password = passwordInput.value;
+            const password = passwordInput.value.trim();
             if (password.length < 6) {
                 passwordError.classList.add('show');
                 passwordInput.style.borderColor = '#e74c3c';
